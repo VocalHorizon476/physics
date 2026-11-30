@@ -121,13 +121,9 @@ $
                 & = 1.73 dot 10^11 C/"kg"
 $
 
-Literaturwert:
 $
-  e/m^e & = 1.759 dot 10^11 C/"kg"
-$
-$
-  "Abweichung       "
-  ((1.759 - 1.73) dot 10^11 C/"kg")/(1.759 dot 10^11 C/"kg") dot 100 % = 1.9%
+  "Literaturwert:       " & e/m^e = 1.759 dot 10^11 C/"kg" \
+     "Abweichung:       " & ((1.759 - 1.73) dot 10^11 C/"kg")/(1.759 dot 10^11 C/"kg") dot 100 % = 1.9%
 $
 
 === c)
@@ -136,3 +132,114 @@ Treffen die Elektronen des Strahls auf die Gasatome, können sie diese anregen.\
 Bei der Abregung kann dann Licht ggf. im sichtbaren Wellenlängenbereich abgegeben werden.
 
 
+#pagebreak()
+== Aufgabe 3)
+=== 3.1 a)
+Im Bild markiert: $t_1 &= 0s$ und $t_2 &= 9.2s$
+$
+  Delta t & = 9.2s \
+        n & = 8 "                  "
+            T      && = (9.2 s)/8 = 1.15s
+$
+
+Abb.: 9a ($t_1 = 0s$ und $t_2 =9.2s$)
+$
+  Delta t & = 9.2s \
+        n & = 8 "             "
+            => T = 1.15s
+$
+
+Abb.: 9b ($t_1 = 0s$ und $t_2 =9.4s$)
+$
+  Delta t & = 9.4s \
+        n & = 8 "             "
+            => T = 1.175s
+$
+
+==== Abhängigkeit $phi_0$ und $T$:
+$
+  T (2°) & approx T(9°) \
+$
+$=>$ Für kleine Winkel ist T näherungsweise nicht von der Auslenkung $alpha$ abhängig\
+$
+  T (90°) & != T(9°) \
+$
+$=>$ Für große Winkel gilt das nicht.
+
+#v(1em)
+=== 3.1 b)
+1. Tabellendaten in den TR übernehmen.
+
+2. Diagramm anlegen:
+#einzug()[
+  x-Achse: $d (10^6 m)$\
+  y-Achse: $T (s)$
+]
+3. Die Punkte liegen augenscheinlich auf einer Geraden.
+#einzug()[
+  $=>$ lineare Regression\
+  $y = 0.049 x + 0.015$
+]
+4. Im physikalischen Kontext:
+#einzug()[
+  Der y-Achsenabschnitt ist im Rahmen der Punktstreuung um die Ausgleichsgerade mit Null verträglich.\
+  $
+    => T (d) & = 0.049 s/(10^6 m) dot d \
+             & = 4.9 dot 10^(-8) s/m dot d
+  $
+]
+
+==== Abhängigkeit $g$ und $T$
+$
+    T (d) & = k dot d = 2pi sqrt(L/g) \
+  k^2 d^2 & = 4 pi^2 L/g \
+        g & = (4 pi^2 L)/(k^2 d^2)
+$
+$
+  g & = (4 pi^2 dot 0.025 m)/((4.9 dot 10^8 s/m)^2 dot (6367000 m)^2) \
+    & = 10.14 m/s^2
+$
+
+Abweichung vom Literaturwert:
+$
+  (10.14 m/s^2 - 9.81 m/s^2)/(9.81 m/s^2) dot 100 % = 3.36%
+$
+
+=== 3.1 c)
+$
+  T & = 2 pi sqrt((0.025 m)/(1962 m/s^2)) \
+    & = 0.0224s \
+    & = 22.4 "ms"
+$
+
+=== 3.2 a)
+Überprüfen durch ausprobieren.
+$
+               T & = 2 pi sqrt(m/D) \
+               m & = T^2/(4 pi^2) dot D \
+  m (8 "kg"/s^2) & = (0.317 s)^2/(4 pi^2) dot 8 "kg"/s^2 = 20.4g \
+            => m & approx 20g", was 2 Gewichtsstücken entspricht."
+$
+Probe:
+$
+  T & = 2 pi sqrt((0.02 "kg")/(8 "kg"/s^2)) = 0.3142s
+$
+Abweichung von $0.3142s$:
+$
+  (0.317s - 0.3142s)/(0.317s) dot 100% & = 0.88% \
+$
+$=>$ Die Dauer $T = 0.317s$ lässt sich mit den Materialien mit einer Abweichung von weniger als 3% realisieren.
+
+#pagebreak()
+=== 3.2 b)
+Als Pendel: nein,\
+#einzug()[
+  da $T = 2 pi sqrt(m/D) != T(g)$.\
+]
+Mittels Auslenkung: ja, da\
+#einzug()[
+  $
+    F_g & = F_D \
+    m g & = D Delta y
+  $
+]
