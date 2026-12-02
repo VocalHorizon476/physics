@@ -16,13 +16,15 @@ $
 $
 $
   => E & = (h dot c)/lambda \
-       & = (h dot c)/(589 "nm")
+       & = (h dot c)/(589 "nm") \
+       & approx 3.37 dot 10^(-19) "J" \
+       & approx 2.10 "eV"
 $
 
 $=>$ Entspricht dem Übergang von $n=4$ nach $n=3$.
 
 === 1.1 c)
-die Na-DL emittiert Licht der Wellenlänge $lambda approx 598$ nm. \
+die Na-DL emittiert Licht der Wellenlänge $lambda approx 589$ nm. \
 Die Na-Atome in der Flamme des Brenners werden zum Einen durch die Energie der Flamme angeregt und zum Anderen werden noch nicht angeregte Atome in der Flamme durch das Licht der DL angeregt. Die Abstrahlung bei beiden Abregungen erfolgt isotrop. Daher fehlt etwas von der Lichtmenge der Lampe auf dem Schirm und es entsteht ein Schatten.
 
 === 1.2 a)
@@ -37,8 +39,8 @@ $
   sin alpha & = a/l = a/sqrt(a^2 + d^2) "      " l^2= a^2 + d^2 \
    n lambda & = g a/sqrt(a^2 + d^2) \
             & "solve nach a liefert" \
-          a & = d dot lambda dot sqrt(1/(lambda^2 dot n^2 - g^2)) \
-            & = 0.143 m dot 589 dot 10^(-9) m dot (1)/((589 dot 10^(-9)m) dot 1^2 - (1.666 dot 10^(-6) m )^2) \
+          a & = d dot n dot lambda dot sqrt(1/(g^2 - lambda^2 dot n^2)) \
+            & = 0.143 m dot 1 dot 589 dot 10^(-9) m dot sqrt(1/((1.666 dot 10^(-6) m)^2 - (589 dot 10^(-9) m)^2 dot 1^2)) \
             & approx 0.054 m
 $
 5.4 cm $=>$ Abstand bestätigt.
@@ -54,13 +56,13 @@ $
 === 1.2 c)
 $
       a_1 & = 143"mm" dot tan (arcsin((588.995"nm")/(1666"nm"))) \
-          & = 54.0436"mm" \
+          & = 54.0463"mm" \
           \
-      a_2 & = 143"mm" dot tan(arcsin((589, 592"nm")/(1666"nm"))) \
-          & = 54.1089"nm" \
+      a_2 & = 143"mm" dot tan(arcsin((589.592"nm")/(1666"nm"))) \
+          & = 54.1089"mm" \
           \
   Delta a & = a_2 - a_1 \
-          & = 54.1089"nm" - 54.0436"nm" \
+          & = 54.1089"mm" - 54.0463"mm" \
           & = 62.6 mu m >> 2 dot 2.4 mu m = 4.8 mu m \
 $
 
@@ -196,7 +198,7 @@ $
         g & = (4 pi^2 L)/(k^2 d^2)
 $
 $
-  g & = (4 pi^2 dot 0.025 m)/((4.9 dot 10^8 s/m)^2 dot (6367000 m)^2) \
+  g & = (4 pi^2 dot 0.025 m)/((4.9 dot 10^(-8) s/m)^2 dot (6367000 m)^2) \
     & = 10.14 m/s^2
 $
 

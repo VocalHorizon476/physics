@@ -1,5 +1,49 @@
+#import "@preview/cetz:0.4.2"
 #import "@preview/zap:0.5.0"
 #set text(lang: "de")
+
+#let fig-roehre = cetz.canvas(length: 1cm, {
+  import cetz.draw: *
+  // Glühwendel
+  let n = 5
+  for i in range(n) {
+    arc((-4 + i * 0.25, 0), start: 180deg, stop: 0deg, radius: 0.125, stroke: 0.8pt)
+  }
+  line((-4, 0), (-4, -1.0), (-4.6, -1.0))
+  line((-4 + n * 0.25, 0), (-4 + n * 0.25, -1.6), (-4.6, -1.6))
+  circle((-4.6, -1.0), radius: 0.07, fill: white)
+  circle((-4.6, -1.6), radius: 0.07, fill: white)
+  content((-5.0, -1.3), $U_H$)
+  content((-3.4, 0.6), text(size: 9pt)[Glühwendel])
+  // Lochblende
+  line((-1.5, 0.15), (-1.5, 1.4), stroke: 1.5pt)
+  line((-1.5, -0.15), (-1.5, -1.4), stroke: 1.5pt)
+  content((-1.5, 1.7), text(size: 9pt)[Lochblende])
+  // U_B: Minus an Wendel, Plus an Blende
+  line((-2.75, -1.6), (-2.75, -2.4), (-2.45, -2.4))
+  circle((-2.38, -2.4), radius: 0.07, fill: white)
+  line((-1.5, -1.4), (-1.5, -2.4), (-1.85, -2.4))
+  circle((-1.92, -2.4), radius: 0.07, fill: white)
+  content((-2.15, -2.75), $U_B$)
+  content((-2.38, -2.1), text(fill: red, weight: "bold")[$-$])
+  content((-1.92, -2.1), text(fill: red, weight: "bold")[$+$])
+  // Kondensator
+  line((0, 1.2), (5, 1.2), stroke: 2pt)
+  line((0, -1.2), (5, -1.2), stroke: 2pt)
+  content((5.4, 1.2), $-$)
+  content((5.4, -1.2), $+$)
+  content((2.5, 1.5), text(size: 9pt)[Plattenkondensator, $U_A$])
+  // Bahnkurve: gerade bis x=0, dann Parabel nach unten bis zur Platte
+  let blue2 = rgb("#1565c0")
+  line((-3.4, 0.1), (0, 0.1), stroke: blue2 + 1.4pt)
+  let pts = range(0, 41).map(i => {
+    let x = i / 40 * 3.0
+    (x, 0.1 - 1.3 * calc.pow(x / 3.0, 2))
+  })
+  line(..pts, stroke: blue2 + 1.4pt)
+  content((3.0, -1.5), $x_0$)
+  content((0.5, -0.7), text(fill: blue2, size: 9pt)[Bahnkurve])
+})
 
 = Korrektur Physikarbeit Nr. 2
 
@@ -109,6 +153,8 @@ Das durch die Beschleunigungsspannung $U_B$ aufgebaute el. Feld zwischen Glühwe
 
 $U_A$ ist die Ablenkspannung, durch die im Plattenkondensator ein elektrisches Feld erzeugt wird, welches die aus der Lochblende austretenden Elektronen ablenkt.
 
+#align(center)[#fig-roehre]
+
 === b)
 $
                W_"kin" & = W_"el" \
@@ -168,4 +214,20 @@ $
             & = 32/(2200 "nF") \
     C_"ges" & = (275 "nF")/4 \
             & = 68.75 "nF"
+$
+
+=== c)
+$
+  C_1 + 0.1 "mF" & = 0.66 "mF" \
+             C_1 & = 0.56 "mF"
+$
+
+=== d)
+$
+                        66 mu"F" & = 44 mu"F" + C_"oben" \
+                        C_"oben" & = 22 mu"F" \
+                      1/C_"oben" & = 1/(44 mu"F") + 1/C_2 \
+  1/(22 mu"F") - 1/(44 mu"F") & = 1/C_2 \
+                    1/(44 mu"F") & = 1/C_2 \
+                             C_2 & = 44 mu"F"
 $
