@@ -871,3 +871,21 @@ $
 $
   Delta E = E_"Anregung"
 $
+
+
+#pagebreak()
+= Fluoreszenz
+\
+Bei Anregung in höhere Energiezustände können Zustände mit geringeren Energien übersprungen werden. \
+Die Abregung kann dann auch über die Zwischenstufen erfolgen.\
+Wird also mit kurzwelliger elektromagnetischer Strahlung angeregt, kann bei der Abregung langwelligere Strahlung emittiert werden.
+
+#align(center)[#image("images/Fluoreszenz.png", width: 70%)]
+
+#pagebreak()
+= Röntgenstrahlung
+\
+Beschleunigte Ladung emittiert elektromagnetische Strahlung.
+
+#align(center)[#image("images/Röntgen.png", width: 70%)]
+
