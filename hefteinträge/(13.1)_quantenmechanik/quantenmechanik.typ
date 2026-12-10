@@ -889,3 +889,53 @@ Beschleunigte Ladung emittiert elektromagnetische Strahlung.
 
 #align(center)[#image("images/Röntgen.png", width: 70%)]
 
+#v(2em)
+Maximale Energie Protonen:
+$
+       E_"max" & = (h dot c)/ lambda \
+  lambda_"min" & = (h dot c)/E_"max" \
+               & = (6.626 dot 10^(-34) j s dot 2.998 dot 10^8 m/s)/(35000 e V) \
+               & = 3.54 dot 10^(-11) m = 0.0354 n m = 35.4 p m
+$
+
+#v(1em)
+Treffen Elektronen z.B. auf eine Metalloberfläche, werden sie dort abgelenkt und abgebremst.\
+Die Energie der dabei entstehenden Photonen entspricht dabei dem Energieverlust der Elektronen.\
+Wird die maximale Energie der Elektronen in #underline[einem] Prozess abgegeben, so haben die Photonen die minimale Wellenlänge:
+
+$
+  lambda_"min" = (h dot c)/E_"max"\
+$
+
+#pagebreak()
+= Spektrum der Röntgenstrahlung
+
+
+
+#align(center)[
+  #image("images/Röntgengerät.png", width: 100%)
+
+  #grid(
+    columns: (1fr, 1fr),
+    align: (horizon),
+    [
+      $
+               l & = d sin theta.alt \
+        n lambda & = 2 l \
+        n lambda & = 2d sin theta.alt \
+        n lambda & = 2d sin alpha/2
+      $
+    ],
+    [
+      #image("images/bragg-reflexion wiederholung.png", width: 80%)
+    ],
+  )
+]
+
+
+== Röntgenspektrum
+
+Beim Abbremsen der Elektronen in der Röntgenanode, wird die dabei frei werdende Energie in zufälligen Mengen in Form von Photonen abgegeben.\
+Diese Photonen nennt man Bremsstrahlung.\
+Das dadurch entstehende Röntgenbremsspektrum ist wegen der zufälligen Energieverteilung kontinuierlich:
+
